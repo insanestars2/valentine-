@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta charset="UTF-8">
+<title>For My Anshu ❤️</title>
+
+<style> 
+    /* Mobile Responsive Design */
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 32px;
+        margin-top: 40px;
+    }
+
+    p {
+        font-size: 20px;
+    }
+
+    button {
+        font-size: 18px;
+        padding: 12px 25px;
+    }
+
+    #message {
+        font-size: 22px;
+    }
+
+    footer {
+        font-size: 18px;
+        padding: 0 10px;
+    }
+
+    #letterBox {
+        width: 90%;
+        font-size: 15px;
+    }
+
+    #secretBtn {
+        font-size: 30px;
+    }
+
+    #scrollBtn {
+        font-size: 24px;
+        padding: 8px 12px;
+    }
+}
+body {
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4, #fbc2eb);
+    font-family: 'Segoe UI', cursive, sans-serif;
+    text-align: center;
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+
+
+@keyframes romanticBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* Secret Button */
+#secretBtn {
+    margin: 20px auto 0 auto;   /* Center horizontally */
+    font-size: 24px;
+    cursor: pointer;
+    animation: pulse 1.5s infinite;
+    color: #ff3366;
+    font-weight: bold;
+    text-align: center;
+
+    display: none; /* Hidden at first */
+    width: fit-content;
+}
+
+
+
+/* Button Animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Letter Popup */
+#letterBox {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: #fff0f5;
+    width: 85%;
+    max-width: 400px;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.3);
+    text-align: center;
+    display: none;
+    z-index: 999;
+}
+
+#letterBox h2 {
+    color: #b30059;
+}
+
+#letterBox p {
+    color: #660033;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Close Button */
+#letterBox button {
+    margin-top: 15px;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 20px;
+    background: #ff3366;
+    color: white;
+    cursor: pointer;
+}
+
+/* Title */
+h1 {
+    margin-top: 70px;
+    color: #b30059;
+    font-size: 45px;
+}
+
+/* Question */
+p {
+    font-size: 24px;
+    color: #660033;
+    margin-top: 20px;
+}
+
+/* Buttons Container */
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    position: relative;
+}
+
+/* Buttons */
+button {
+    padding: 15px 35px;
+    font-size: 20px;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    transition: 0.3s ease;
+    box-shadow: 0px 5px 10px rgba(0,0,0,0.2);
+}
+
+/* Yes Button */
+#yesBtn {
+    background: #ff3366;
+    color: white;
+}
+
+#yesBtn:hover {
+    background: #cc0044;
+    transform: scale(1.1);
+}
+
+/* No Button */
+#noBtn {
+    background: #777;
+    color: white;
+    position: relative;
+}
+
+/* Message */
+#message {
+    margin-top: 40px;
+    font-size: 26px;
+    color: #b30059;
+    display: none;
+    animation: pop 0.5s ease-in-out;
+}
+
+/* Animation */
+@keyframes pop {
+    0% {transform: scale(0);}
+    100% {transform: scale(1);}
+}
+
+/* Footer */
+footer {
+    position: fixed;
+    bottom: 20px;
+    width: 100%;
+    font-size: 20px;   /* Bigger font */
+    color: #4d0026;
+    font-weight: bold;
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    color: rgba(255, 0, 102, 0.4);
+    font-size: 25px;
+    animation: float 6s infinite;
+}
+
+@keyframes float {
+    0% {
+        transform: translateY(100vh);
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-10vh);
+        opacity: 0;
+    }
+}
+/* Romantic Floating Hearts */
+.bg-heart {
+    position: fixed;
+    bottom: -20px;
+    font-size: 22px;
+    opacity: 0.4;
+    animation: floatUp 10s linear infinite;
+    pointer-events: none;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0) scale(1);
+        opacity: 0.5;
+    }
+    to {
+        transform: translateY(-120vh) scale(1.5);
+        opacity: 0;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+
+<!-- Romantic Background Hearts -->
+<span class="bg-heart" style="left:5%; animation-delay:0s">💖</span>
+<span class="bg-heart" style="left:15%; animation-delay:2s">💕</span>
+<span class="bg-heart" style="left:30%; animation-delay:4s">💘</span>
+<span class="bg-heart" style="left:45%; animation-delay:1s">❤️</span>
+<span class="bg-heart" style="left:60%; animation-delay:3s">💞</span>
+<span class="bg-heart" style="left:75%; animation-delay:5s">💓</span>
+<span class="bg-heart" style="left:90%; animation-delay:0s">💗</span>
+<span class="bg-heart" style="left:100%; animation-delay:2s">💞</span>
+<span class="bg-heart" style="left:50%; animation-delay:4s">💓</span>
+<span class="bg-heart" style="left:10%; animation-delay:6s">💗</span>
+<span class="bg-heart" style="left:20%; animation-delay:1s">💖</span>
+<span class="bg-heart" style="left:70%; animation-delay:3s">💕</span>
+<span class="bg-heart" style="left:80%; animation-delay:5s">💘</span>
+<span class="bg-heart" style="left:65%; animation-delay:7s">❤️</span>
+
+<h1>💌 Hey Anshul 💌</h1>
+
+<p>Will you be my Valentine? 💖</p>
+
+<div class="buttons">
+    <button id="yesBtn" onclick="sayYes()">Yes ❤️</button>
+    <button id="noBtn" ontouchstart="moveNo()" onmouseenter="moveNo()">No 💔</button>
+
+</div>
+
+<div id="message">
+
+    Yayyy!! 🥰❤️ <br>
+    I love you sooo much Anshul! 💕💋
+
+    <div id="secretBtn" onclick="openLetter()">
+        Open with love💌 
+    </div>
+<br><br><br><br><br><br>
+  Made by Vanida Quadras, Soon to be D’Souza 💍
+</div>
+
+
+<footer>
+    Made by Vanida Quadras, Soon to be D’Souza 💍
+</footer>
+
+<script>
+function sayYes() {
+
+    document.getElementById("message").style.display = "block";
+
+    // Show secret button
+    document.getElementById("secretBtn").style.display = "block";
+
+    // Start floating No button
+    if (!intervalStarted) {
+        setInterval(moveNo, 800);
+        intervalStarted = true;
+    }
+}
+
+
+/* Move No Button */
+function moveNo() {
+
+    const noBtn = document.getElementById("noBtn");
+
+    const btnWidth = noBtn.offsetWidth;
+    const btnHeight = noBtn.offsetHeight;
+
+    const padding = 15;
+
+    // Safe area (avoid footer + top)
+    const topSafe = 120;
+    const bottomSafe = window.innerHeight - btnHeight - 140;
+
+    const leftSafe = padding;
+    const rightSafe = window.innerWidth - btnWidth - padding;
+
+    const x = Math.random() * (rightSafe - leftSafe) + leftSafe;
+    const y = Math.random() * (bottomSafe - topSafe) + topSafe;
+
+    noBtn.style.position = "absolute";
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+
+/* Animate Hearts */
+const hearts = document.querySelectorAll('.heart');
+
+hearts.forEach((heart, index) => {
+    heart.style.animationDelay = index * 1.5 + "s";
+});
+/* Open Love Letter */
+function openLetter() {
+    document.getElementById("letterBox").style.display = "block";
+}
+
+/* Close Love Letter */
+function closeLetter() {
+    document.getElementById("letterBox").style.display = "none";
+}
+let intervalStarted = false;
+
+function sayYes() {
+
+    // Show love message
+    document.getElementById("message").style.display = "block";
+
+    // Show secret button
+    document.getElementById("secretBtn").style.display = "block";
+
+    // Start floating No button
+    if (!intervalStarted) {
+        setInterval(moveNo, 800);
+        intervalStarted = true;
+    }
+}
+
+
+/* Move No Button (Stay Inside Screen) */
+function moveNo() {
+
+    const noBtn = document.getElementById("noBtn");
+
+    const btnWidth = noBtn.offsetWidth;
+    const btnHeight = noBtn.offsetHeight;
+
+    const padding = 20;
+
+    // Limit bottom area so it doesn't go behind footer
+    const bottomLimit = window.innerHeight - btnHeight - 120;
+
+    const maxX = window.innerWidth - btnWidth - padding;
+    const maxY = bottomLimit;
+
+    const minX = padding;
+    const minY = padding + 100; // avoid top overlap
+
+    const x = Math.random() * (maxX - minX) + minX;
+    const y = Math.random() * (maxY - minY) + minY;
+
+    noBtn.style.position = "absolute";
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+}
+
+</script>
+
+
+<!-- Love Letter Popup -->
+<div id="letterBox">
+
+    <h2>For My Anshu ❤️</h2>
+
+    <p>
+        Happy Valentine’s Day, my love 💕<br><br>
+
+        I love you forever and everr ♾️💖<br><br>
+
+        This is my first ever Valentine, and I am so blessed
+        to celebrate it with my Anshu — my most favourite person
+        in the whole world 🌍💘<br><br>
+
+        You are my happiness, my comfort, my safe place,
+        and my biggest blessing 🥰✨<br><br>
+
+        Every smile of yours makes my day brighter,
+        every hug of yours makes me feel complete 🤗❤️<br><br>
+
+        Meet me tomorrow, my darlings…
+        I’ll be waiting for you with all my love 💋🌹<br><br>
+
+        Always yours,<br>
+        Vanida ( Your Gundu)💍💕
+    </p>
+
+    <button onclick="closeLetter()">Close 💖</button>
+
+</div>
+
+</body>
+</html>
